@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { ChevronDown, Download, Eye } from 'lucide-react';
-import jashuvaPotrait from '@/assets/jashuva-portrait.jpg';
+import jashuvaPotrait from '/lovable-uploads/b5ac55b3-33b0-4b31-99ea-f144b354c61e.png';
 
 export default function HeroSection() {
   const scrollToProjects = () => {
@@ -33,18 +33,18 @@ export default function HeroSection() {
               <Button 
                 onClick={scrollToProjects}
                 size="lg"
-                className="bg-primary hover:bg-primary-glow text-primary-foreground font-semibold px-8 py-6 text-lg group"
+                className="interactive-button text-primary-foreground font-semibold px-8 py-6 text-lg group border-0"
               >
-                <Eye className="mr-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                <Eye className="mr-2 h-5 w-5 icon-bounce group-hover:translate-x-1" />
                 View Projects
               </Button>
               <Button 
                 variant="outline" 
                 size="lg"
                 onClick={() => window.open('/resume.pdf', '_blank')}
-                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground px-8 py-6 text-lg group"
+                className="border-2 border-secondary text-secondary hover:bg-secondary hover:text-secondary-foreground px-8 py-6 text-lg group interactive-button"
               >
-                <Download className="mr-2 h-5 w-5 group-hover:translate-y-1 transition-transform" />
+                <Download className="mr-2 h-5 w-5 icon-bounce group-hover:translate-y-1" />
                 View Resume
               </Button>
             </div>
@@ -52,7 +52,7 @@ export default function HeroSection() {
           
           {/* Right Content - Portrait */}
           <div className="flex justify-center lg:justify-end fade-in-up">
-            <div className="relative">
+            <div className="relative float-animation">
               <div className="w-80 h-80 rounded-full overflow-hidden neon-border">
                 <img 
                   src={jashuvaPotrait} 
@@ -60,8 +60,9 @@ export default function HeroSection() {
                   className="w-full h-full object-cover object-center"
                 />
               </div>
-              {/* Glow Effect */}
-              <div className="absolute inset-0 w-80 h-80 rounded-full bg-gradient-to-r from-primary/20 to-accent/20 blur-2xl -z-10 animate-pulse"></div>
+              {/* Multi-colored Glow Effect */}
+              <div className="absolute inset-0 w-80 h-80 rounded-full bg-gradient-to-r from-primary/30 via-secondary/20 to-accent/30 blur-2xl -z-10 animate-pulse"></div>
+              <div className="absolute inset-0 w-80 h-80 rounded-full bg-gradient-to-l from-warning/20 via-success/10 to-primary/20 blur-3xl -z-20 animate-pulse" style={{ animationDelay: '1s' }}></div>
             </div>
           </div>
         </div>

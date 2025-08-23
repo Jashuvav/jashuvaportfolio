@@ -46,7 +46,13 @@ export default function SkillsSection() {
                   <Badge 
                     key={skill}
                     variant="outline"
-                    className="bg-card hover:bg-card-hover border-primary/30 text-card-foreground hover:text-primary hover:border-primary transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-primary/20 px-4 py-2 text-sm font-medium"
+                    className="bg-card hover:bg-card-hover border-accent/30 text-card-foreground hover:text-accent hover:border-accent transition-all duration-300 transform hover:scale-110 hover:shadow-lg hover:shadow-accent/30 px-4 py-2 text-sm font-medium interactive-button cursor-pointer"
+                    style={{
+                      background: index % 4 === 0 ? 'linear-gradient(135deg, hsl(var(--primary) / 0.1), hsl(var(--secondary) / 0.1))' :
+                                 index % 4 === 1 ? 'linear-gradient(135deg, hsl(var(--secondary) / 0.1), hsl(var(--accent) / 0.1))' :
+                                 index % 4 === 2 ? 'linear-gradient(135deg, hsl(var(--accent) / 0.1), hsl(var(--success) / 0.1))' :
+                                 'linear-gradient(135deg, hsl(var(--success) / 0.1), hsl(var(--primary) / 0.1))'
+                    }}
                   >
                     {skill}
                   </Badge>

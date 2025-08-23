@@ -89,16 +89,16 @@ export default function ProjectsSection() {
                   <Button 
                     variant="ghost" 
                     size="sm"
-                    className="text-primary hover:text-primary-glow hover:bg-primary/10"
+                    className="text-accent hover:text-accent-hover hover:bg-accent/10 interactive-button"
                     onClick={(e) => {
                       e.stopPropagation();
                       window.open(project.link, '_blank', 'noopener');
                     }}
                   >
-                    <Github className="h-4 w-4 mr-2" />
+                    <Github className="h-4 w-4 mr-2 icon-bounce" />
                     View Code
                   </Button>
-                  <ExternalLink className="h-4 w-4 text-muted-foreground group-hover:text-primary transition-colors" />
+                  <ExternalLink className="h-4 w-4 text-muted-foreground group-hover:text-secondary transition-colors icon-bounce" />
                 </div>
               </CardContent>
             </Card>

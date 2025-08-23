@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
-import { Mail, Phone, Github, Linkedin, Copy, CheckCircle } from 'lucide-react';
+import { Mail, Phone, Github, Linkedin, Copy, CheckCircle, Send, Sparkles } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 
 const contactInfo = [
@@ -104,12 +104,22 @@ export default function ContactSection() {
               {contactInfo.map((info, index) => {
                 const Icon = info.icon;
                 return (
-                  <Card key={index} className="glass border-glass-border hover:border-primary/50 transition-all duration-300">
+                  <Card key={index} className="glass border-glass-border hover:border-primary/50 transition-all duration-300 card-3d">
                     <CardContent className="p-6">
                       <div className="flex items-center justify-between">
                         <div className="flex items-center space-x-4">
-                          <div className="p-3 bg-primary/10 rounded-lg">
-                            <Icon className="h-5 w-5 text-primary" />
+                          <div className={`p-3 rounded-lg ${
+                            index === 0 ? 'bg-primary/20' :
+                            index === 1 ? 'bg-secondary/20' :
+                            index === 2 ? 'bg-accent/20' :
+                            'bg-success/20'
+                          }`}>
+                            <Icon className={`h-5 w-5 icon-bounce ${
+                              index === 0 ? 'text-primary' :
+                              index === 1 ? 'text-secondary' :
+                              index === 2 ? 'text-accent' :
+                              'text-success'
+                            }`} />
                           </div>
                           <div>
                             <p className="font-medium text-card-foreground">{info.label}</p>
@@ -117,25 +127,27 @@ export default function ContactSection() {
                               href={info.href}
                               target={info.copyable ? undefined : "_blank"}
                               rel={info.copyable ? undefined : "noopener noreferrer"}
-                              className="text-muted-foreground hover:text-primary transition-colors"
+                              className="text-muted-foreground hover:text-accent transition-colors"
                             >
                               {info.value}
                             </a>
                           </div>
                         </div>
-                        {info.copyable && (
+                        {info.copyable ? (
                           <Button
                             variant="ghost"
                             size="icon"
                             onClick={() => copyToClipboard(info.value, info.label)}
-                            className="hover:bg-primary/10"
+                            className="hover:bg-primary/10 interactive-button"
                           >
                             {copiedItem === info.label ? (
-                              <CheckCircle className="h-4 w-4 text-green-500" />
+                              <CheckCircle className="h-4 w-4 text-success icon-bounce" />
                             ) : (
-                              <Copy className="h-4 w-4 text-muted-foreground" />
+                              <Copy className="h-4 w-4 text-muted-foreground icon-bounce" />
                             )}
                           </Button>
+                        ) : (
+                          <Sparkles className="h-4 w-4 text-warning icon-bounce" />
                         )}
                       </div>
                     </CardContent>
@@ -197,8 +209,9 @@ export default function ContactSection() {
                   
                   <Button 
                     type="submit" 
-                    className="w-full bg-primary hover:bg-primary-glow text-primary-foreground font-semibold py-6"
+                    className="w-full interactive-button text-primary-foreground font-semibold py-6 group"
                   >
+                    <Send className="mr-2 h-4 w-4 icon-bounce group-hover:translate-x-1" />
                     Send Message
                   </Button>
                 </form>
