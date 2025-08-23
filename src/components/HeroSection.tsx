@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { ChevronDown, Download, Eye } from 'lucide-react';
-import jashuvaPotrait from '/lovable-uploads/b5ac55b3-33b0-4b31-99ea-f144b354c61e.png';
+import jashuvaPotrait from '@/assets/jashuva-portrait.jpg';
 
 export default function HeroSection() {
   const scrollToProjects = () => {
