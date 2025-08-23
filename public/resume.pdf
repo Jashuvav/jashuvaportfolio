@@ -1,0 +1,11 @@
+# Placeholder Resume PDF
+
+This is a placeholder file for Jashuva Vanguri's resume. 
+In a real implementation, this would be replaced with the actual PDF resume file.
+
+To update this:
+1. Replace this file with the actual resume PDF
+2. Ensure the filename remains "resume.pdf"
+3. The file will be accessible at "/resume.pdf" from the website
+
+Current placeholder content serves as a fallback until the real resume is uploaded.
