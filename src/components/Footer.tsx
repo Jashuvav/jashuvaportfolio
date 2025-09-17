@@ -31,7 +31,7 @@ export default function Footer() {
             <Button 
               variant="ghost" 
               size="icon"
-              onClick={() => window.open('https://github.com/Jashuvav', '_blank', 'noopener')}
+              onClick={() => window.open('https://github.com/your-username', '_blank', 'noopener')}
               className="hover:bg-primary/10 hover:text-primary transition-colors"
             >
               <Github className="h-5 w-5" />
@@ -39,7 +39,7 @@ export default function Footer() {
             <Button 
               variant="ghost" 
               size="icon"
-              onClick={() => window.open('https://linkedin.com/in/jashuva-vanguri', '_blank', 'noopener')}
+              onClick={() => window.open('https://linkedin.com/in/your-profile', '_blank', 'noopener')}
               className="hover:bg-primary/10 hover:text-primary transition-colors"
             >
               <Linkedin className="h-5 w-5" />

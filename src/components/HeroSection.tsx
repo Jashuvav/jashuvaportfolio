@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { ChevronDown, Download, Eye } from 'lucide-react';
-import jashuvaPotrait from '@/assets/jashuva-portrait.jpg';
+import rohitPortrait from '@/assets/rohit-portrait.jpg';
 
 export default function HeroSection() {
   const scrollToProjects = () => {
@@ -22,7 +22,7 @@ export default function HeroSection() {
                 .
               </h1>
               <div className="font-title text-xl md:text-2xl text-primary font-medium">
-                AI Enthusiast • Software Developer • Blockchain Explorer  
+                Web Developer • AI Enthusiast • Software Developer • Blockchain Explorer  
               </div>
               <p className="text-lg text-muted-foreground leading-relaxed max-w-lg">
                 Turning ideas into AI-powered solutions and clean, scalable web apps.
@@ -53,16 +53,38 @@ export default function HeroSection() {
           {/* Right Content - Portrait */}
           <div className="flex justify-center lg:justify-end fade-in-up">
             <div className="relative float-animation">
-              <div className="w-80 h-80 rounded-full overflow-hidden neon-border">
+              <div className="w-96 h-96 overflow-hidden relative" style={{
+                clipPath: 'polygon(25% 0%, 75% 2%, 95% 18%, 98% 45%, 92% 70%, 85% 88%, 65% 98%, 35% 100%, 12% 95%, 3% 78%, 0% 55%, 5% 25%, 18% 8%)'
+              }}>
                 <img 
-                  src={jashuvaPotrait} 
-                  alt="Jashuva Vanguri - AI Enthusiast & Software Developer"
+                  src={rohitPortrait} 
+                  alt="Rohit - Web Developer & AI Enthusiast & Software Developer"
                   className="w-full h-full object-cover object-center"
+                  loading="eager"
                 />
+                {/* Neon outline */}
+                <div className="absolute inset-0 border-4 border-cyan-400 shadow-[0_0_20px_#00ffff,inset_0_0_20px_#00ffff] animate-pulse" style={{
+                  clipPath: 'polygon(25% 0%, 75% 2%, 95% 18%, 98% 45%, 92% 70%, 85% 88%, 65% 98%, 35% 100%, 12% 95%, 3% 78%, 0% 55%, 5% 25%, 18% 8%)'
+                }}></div>
+                {/* Secondary neon glow */}
+                <div className="absolute inset-0 border-2 border-purple-400 shadow-[0_0_15px_#a855f7,inset_0_0_15px_#a855f7] animate-pulse" style={{
+                  clipPath: 'polygon(25% 0%, 75% 2%, 95% 18%, 98% 45%, 92% 70%, 85% 88%, 65% 98%, 35% 100%, 12% 95%, 3% 78%, 0% 55%, 5% 25%, 18% 8%)',
+                  animationDelay: '0.5s'
+                }}></div>
               </div>
               {/* Multi-colored Glow Effect */}
-              <div className="absolute inset-0 w-80 h-80 rounded-full bg-gradient-to-r from-primary/30 via-secondary/20 to-accent/30 blur-2xl -z-10 animate-pulse"></div>
-              <div className="absolute inset-0 w-80 h-80 rounded-full bg-gradient-to-l from-warning/20 via-success/10 to-primary/20 blur-3xl -z-20 animate-pulse" style={{ animationDelay: '1s' }}></div>
+              <div className="absolute inset-0 w-96 h-96 bg-gradient-to-r from-cyan-400/40 via-purple-400/30 to-pink-400/40 blur-2xl -z-10 animate-pulse" style={{
+                clipPath: 'polygon(20% 0%, 80% 3%, 97% 20%, 100% 50%, 95% 75%, 80% 92%, 60% 100%, 30% 98%, 8% 92%, 0% 72%, 2% 48%, 8% 20%)'
+              }}></div>
+              <div className="absolute inset-0 w-96 h-96 bg-gradient-to-l from-blue-400/30 via-green-400/20 to-yellow-400/30 blur-3xl -z-20 animate-pulse" style={{ 
+                animationDelay: '1s',
+                clipPath: 'polygon(30% 0%, 70% 5%, 90% 25%, 95% 55%, 88% 80%, 75% 95%, 45% 100%, 20% 95%, 5% 80%, 0% 50%, 8% 20%, 22% 5%)'
+              }}></div>
+              {/* Extra outer glow */}
+              <div className="absolute inset-0 w-96 h-96 bg-gradient-to-tr from-cyan-300/20 via-purple-300/15 to-pink-300/20 blur-4xl -z-30 animate-pulse" style={{ 
+                animationDelay: '1.5s',
+                clipPath: 'polygon(15% 0%, 85% 8%, 100% 30%, 100% 70%, 85% 100%, 50% 100%, 15% 95%, 0% 70%, 0% 30%)'
+              }}></div>
             </div>
           </div>
         </div>

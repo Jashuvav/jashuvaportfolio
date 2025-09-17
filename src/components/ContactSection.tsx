@@ -25,15 +25,15 @@ const contactInfo = [
   {
     icon: Github,
     label: "GitHub",
-    value: "github.com/Jashuvav",
-    href: "https://github.com/Jashuvav",
+    value: "github.com/your-username",
+    href: "https://github.com/your-username",
     copyable: false
   },
   {
     icon: Linkedin,
     label: "LinkedIn",
-    value: "linkedin.com/in/jashuva-vanguri", 
-    href: "https://linkedin.com/in/jashuva-vanguri",
+    value: "linkedin.com/in/your-profile", 
+    href: "https://linkedin.com/in/your-profile",
     copyable: false
   }
 ];
