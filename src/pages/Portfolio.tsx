@@ -11,7 +11,7 @@ import Footer from '@/components/Footer';
 
 export default function Portfolio() {
   useEffect(() => {
-    // Add scroll-based animations
+    // Add scroll-based animation
     const observerOptions = {
       threshold: 0.1,
       rootMargin: '0px 0px -50px 0px'
@@ -25,7 +25,7 @@ export default function Portfolio() {
       });
     }, observerOptions);
 
-    // Observe all sections
+    // Observe all section
     const sections = document.querySelectorAll('.section');
     sections.forEach((section) => observer.observe(section));
 
@@ -34,7 +34,7 @@ export default function Portfolio() {
 
   return (
     <div className="min-h-screen relative">
-      {/* Three.js Background */}
+      {/* Three.js Background used */}
       <Suspense fallback={<div className="particles-bg bg-gradient-to-br from-background via-card to-background" />}>
         <ThreeBackground />
       </Suspense>
